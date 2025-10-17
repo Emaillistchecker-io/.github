@@ -43,9 +43,10 @@ We provide official, well-maintained SDKs for popular programming languages:
 | PHP | [emaillistchecker-php](https://github.com/Emaillistchecker-io/emaillistchecker-php) | Composer | ✅ Active |
 | Python | [emaillistchecker-python](https://github.com/Emaillistchecker-io/emaillistchecker-python) | pip | ✅ Active |
 | Node.js | [emaillistchecker-node](https://github.com/Emaillistchecker-io/emaillistchecker-node) | npm | ✅ Active |
-| Ruby | [emaillistchecker-ruby](https://github.com/Emaillistchecker-io/emaillistchecker-ruby) | gem | 🚧 Coming Soon |
-| Go | [emaillistchecker-go](https://github.com/Emaillistchecker-io/emaillistchecker-go) | go get | 🚧 Coming Soon |
-| .NET | [emaillistchecker-dotnet](https://github.com/Emaillistchecker-io/emaillistchecker-dotnet) | NuGet | 🚧 Coming Soon |
+| Browser JS | [emaillistchecker-js](https://github.com/Emaillistchecker-io/emaillistchecker-js) | CDN | ✅ Active |
+| Ruby | [emaillistchecker-ruby](https://github.com/Emaillistchecker-io/emaillistchecker-ruby) | gem | ✅ Active |
+| Go | [emaillistchecker-go](https://github.com/Emaillistchecker-io/emaillistchecker-go) | go get | ✅ Active |
+| .NET | [emaillistchecker-dotnet](https://github.com/Emaillistchecker-io/emaillistchecker-dotnet) | NuGet | ✅ Active |
 
 ---
 
@@ -66,6 +67,18 @@ pip install emaillistchecker
 
 # Node.js
 npm install @emaillistchecker/sdk
+
+# Ruby
+gem install emaillistchecker
+
+# Go
+go get github.com/Emaillistchecker-io/emaillistchecker-go
+
+# .NET
+dotnet add package EmailListChecker
+
+# Browser JS (via CDN)
+# <script src="https://cdn.jsdelivr.net/gh/Emaillistchecker-io/emaillistchecker-js@main/src/emaillistchecker.js"></script>
 ```
 
 ### 3. Verify an Email
