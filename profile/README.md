@@ -234,8 +234,8 @@ All SDKs are released under the MIT License. See individual repositories for det
 </p>
 
 <p align="center">
-  <a href="https://platform.emaillistchecker.io">Website</a> •
+  <a href="https://www.emaillistchecker.io">Website</a> •
   <a href="https://platform.emaillistchecker.io/api">API Docs</a> •
-  <a href="https://platform.emaillistchecker.io/pricing">Pricing</a> •
-  <a href="https://platform.emaillistchecker.io/support">Support</a>
+  <a href="https://www.emaillistchecker.io/pricing">Pricing</a> •
+  <a href="https:/docs.emaillistchecker.io/support">Support</a>
 </p>
